@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <!-- Flat Icons -->
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css" />
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+
+
+
+  <!-- poppoins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+
+    .special-text {
+      font-family: "Dancing Script", cursive;
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <div class="flex flex-col items-center">
+    <div class="flex items-center justify-between w-[200px] md:w-[300px]">
+      <div class="inline-block h-[2px] bg-black w-[50px]"></div>
+      <h1 class="text-2xl font-semibold">BEST SELLER</h1>
+      <div class="inline-block h-[2px] bg-black w-[50px]"></div>
+    </div>
+    <p class="special-text text-[#878787] text-2xl">Top sale in this week</p>
+  </div>
+
+
+  <section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+    <div class="flex flex-col gap-3">
+      <div class="relative group overflow-hidden">
+        <img src="./imgs/trending/wmn1.webp" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+        <img src="./imgs/trending/wmn2.webp" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+        <div class="absolute inset-0 z-[2] transition-all duration-300 group-hover:bg-black/40">
+
+          <div class="absolute top-4 left-5 flex flex-col gap-2 opacity-0 transition-all duration-300 group-hover:opacity-100">
+            <span class="-translate-y-5 transition-transform duration-300 group-hover:translate-y-0">
+              <i class="fi fi-rr-shuffle cursor-pointer text-lg text-white"></i>
+            </span>
+            <span class="-translate-y-5 transition-transform duration-300 delay-100 group-hover:translate-y-0">
+              <i class="fi fi-sr-heart cursor-pointer text-lg text-white transition-colors hover:text-red-500"></i>
+            </span>
+          </div>
+
+          <div class="absolute bottom-2 right-2 grid gap-2 md:gap-1
+            md:-translate-y-full
+             md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:md:group-hover:-translate-y-1/4 md:opacity-0 md:transition-all md:duration-500 md:group-hover:opacity-100">
+
+            <button class="open-brv-btn group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md
+                   md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick View
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-eye text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+
+            <button class="open-qshop-modal group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md md:-translate-y-[50px]
+                     md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick Shop
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-shopping-cart text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="text-[14px] font-semibold text-[#333333]">
+          <a href=""> Blush Beanie </a>
+        </p>
+        <p class="text-[#696969] text-sm">
+          <span>$</span>
+          15.00
+        </p>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-3">
+      <div class="relative group overflow-hidden">
+        <img src="./imgs/trending/pants1.webp" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+        <img src="./imgs/trending/im1.webp" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+        <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+          <div class="absolute top-4 left-5 flex flex-col gap-1">
+            <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+              <i class="text-xl fi fi-rr-shuffle"></i>
+            </span>
+            <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+              <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+            </span>
+          </div>
+          <div class="absolute bottom-2 right-2 grid gap-2 md:gap-1
+            md:-translate-y-full
+            md:translate-y-
+             md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:md:group-hover:-translate-y-1/4 md:opacity-0 md:transition-all md:duration-500 md:group-hover:opacity-100">
+
+            <button class="open-brv-btn group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md
+                   md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick View
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-eye text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+
+            <button class="open-qshop-modal group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md md:-translate-y-[50px]
+                     md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick Shop
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-shopping-cart text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="text-[14px] font-semibold text-[#333333]">
+          <a href=""> Blush Beanie </a>
+        </p>
+        <p class="text-[#696969] text-sm">
+          <span>$</span>
+          15.00
+        </p>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-3">
+      <div class="relative group overflow-hidden">
+        <img src="./imgs/trending/tshirt.webp" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+        <img src="./imgs/trending/tshirt2.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+        <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+          <div class="absolute top-4 left-5 flex flex-col gap-1">
+            <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+              <i class="text-xl fi fi-rr-shuffle"></i>
+            </span>
+            <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+              <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+            </span>
+          </div>
+          <div class="absolute bottom-2 right-2 grid gap-2 md:gap-1
+            md:-translate-y-full
+            md:translate-y-
+             md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:md:group-hover:-translate-y-1/4 md:opacity-0 md:transition-all md:duration-500 md:group-hover:opacity-100">
+
+            <button class="open-brv-btn group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md
+                   md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick View
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-eye text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+
+            <button class="open-qshop-modal group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md md:-translate-y-[50px]
+                     md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick Shop
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-shopping-cart text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="text-[14px] font-semibold text-[#333333]">
+          <a href=""> Blush Beanie </a>
+        </p>
+        <p class="text-[#696969] text-sm">
+          <span>$</span>
+          15.00
+        </p>
+      </div>
+      <div class="flex gap-3 justify-start">
+        <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-red-300" data-img="./imgs/trending/tshirt3.webp"></span>
+        <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-gray-300" data-img="./imgs/trending/tshirt4.webp"></span>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-3">
+      <div class="relative group overflow-hidden">
+        <img src="./imgs/trending/icecap2.jpg" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+        <img src="./imgs/trending/icecap.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+        <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+          <div class="absolute top-4 left-5 flex flex-col gap-1">
+            <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+              <i class="text-xl fi fi-rr-shuffle"></i>
+            </span>
+            <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+              <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+            </span>
+          </div>
+          <div class="absolute bottom-2 right-2 grid gap-2 md:gap-1
+            md:-translate-y-full
+            md:translate-y-
+             md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:md:group-hover:-translate-y-1/4 md:opacity-0 md:transition-all md:duration-500 md:group-hover:opacity-100">
+
+            <button class="open-brv-btn group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md
+                   md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick View
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-eye text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+
+            <button class="open-qshop-modal group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md md:-translate-y-[50px]
+                     md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick Shop
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-shopping-cart text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="text-[14px] font-semibold text-[#333333]">
+          <a href=""> Blush Beanie </a>
+        </p>
+        <p class="text-[#696969] text-sm">
+          <span>$</span>
+          15.00
+        </p>
+      </div>
+      <div class="flex gap-3 justify-center">
+        <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-red-300" data-img="./imgs/trending/icecappink.webp"></span>
+        <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-gray-300" data-img="./imgs/trending/icecap2.jpg">
+        </span>
+        <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-black" data-img="./imgs/trending/icecap.jpg">
+        </span>
+      </div>
+    </div>
+
+
+
+
+    <div class="flex flex-col gap-3">
+      <div class="relative group overflow-hidden">
+        <img src="./imgs/trending/women3.webp" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+        <img src="./imgs/trending/women7.webp" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+        <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+          <div class="absolute top-4 left-5 flex flex-col gap-1">
+            <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+              <i class="text-xl fi fi-rr-shuffle"></i>
+            </span>
+            <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+              <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+            </span>
+          </div>
+          <div class="absolute bottom-2 right-2 grid gap-2 md:gap-1
+            md:-translate-y-full
+            md:translate-y-
+             md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:md:group-hover:-translate-y-1/4 md:opacity-0 md:transition-all md:duration-500 md:group-hover:opacity-100">
+
+            <button class="open-brv-btn group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md
+                   md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick View
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-eye text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+
+            <button class="open-qshop-modal group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md md:-translate-y-[50px]
+                     md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick Shop
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-shopping-cart text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="text-[14px] font-semibold text-[#333333]">
+          <a href=""> Blush Beanie </a>
+        </p>
+        <p class="text-[#696969] text-sm">
+          <span>$</span>
+          15.00
+        </p>
+      </div>
+      <div class="flex gap-3 justify-start">
+        <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-red-300" data-img="./imgs/trending/women4.webp"></span>
+        <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-gray-300" data-img="./imgs/trending/women3.webp">
+        </span>
+
+      </div>
+    </div>
+
+
+    <div class="flex flex-col gap-3">
+      <div class="relative group overflow-hidden">
+        <img src="./imgs/trending/watch1.webp" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+        <img src="./imgs/trending/watch2.webp" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+        <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+          <div class="absolute top-4 left-5 flex flex-col gap-1">
+            <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+              <i class="text-xl fi fi-rr-shuffle"></i>
+            </span>
+            <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+              <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+            </span>
+          </div>
+          <div class="absolute bottom-2 right-2 grid gap-2 md:gap-1
+            md:-translate-y-full
+            md:translate-y-
+             md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:md:group-hover:-translate-y-1/4 md:opacity-0 md:transition-all md:duration-500 md:group-hover:opacity-100">
+
+            <button class="open-brv-btn group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md
+                   md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick View
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-eye text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+
+            <button class="open-qshop-modal group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md md:-translate-y-[50px]
+                     md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick Shop
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-shopping-cart text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="text-[14px] font-semibold text-[#333333]">
+          <a href=""> Blush Beanie </a>
+        </p>
+        <p class="text-[#696969] text-sm">
+          <span>$</span>
+          15.00
+        </p>
+      </div>
+      <div class="flex gap-3 justify-start">
+        <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-black" data-img="./imgs/trending/watch3.webp"></span>
+        <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-red-300" data-img="./imgs/trending/watch1.webp">
+        </span>
+
+      </div>
+    </div>
+
+
+    <div class="flex flex-col gap-3">
+      <div class="relative group overflow-hidden">
+        <img src="./imgs/trending/pants2.webp" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+        <img src="./imgs/trending/pants4.webp" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+        <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+          <div class="absolute top-4 left-5 flex flex-col gap-1">
+            <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+              <i class="text-xl fi fi-rr-shuffle"></i>
+            </span>
+            <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+              <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+            </span>
+          </div>
+          <div class="absolute bottom-2 right-2 grid gap-2 md:gap-1
+            md:-translate-y-full
+            md:translate-y-
+             md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:md:group-hover:-translate-y-1/4 md:opacity-0 md:transition-all md:duration-500 md:group-hover:opacity-100">
+
+            <button class="open-brv-btn group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md
+                   md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick View
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-eye text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+
+            <button class="open-qshop-modal group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md md:-translate-y-[50px]
+                     md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick Shop
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-shopping-cart text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="text-[14px] font-semibold text-[#333333]">
+          <a href=""> Blush Beanie </a>
+        </p>
+        <p class="text-[#696969] text-sm">
+          <span>$</span>
+          15.00
+        </p>
+      </div>
+    </div>
+
+
+    <div class="flex flex-col gap-3">
+      <div class="relative group overflow-hidden">
+        <img src="./imgs/trending/pants2.webp" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+        <img src="./imgs/trending/pants4.webp" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+        <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+          <div class="absolute top-4 left-5 flex flex-col gap-1">
+            <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+              <i class="text-xl fi fi-rr-shuffle"></i>
+            </span>
+            <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+              <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+            </span>
+          </div>
+          <div class="absolute bottom-2 right-2 grid gap-2 md:gap-1
+            md:-translate-y-full
+            md:translate-y-
+             md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:md:group-hover:-translate-y-1/4 md:opacity-0 md:transition-all md:duration-500 md:group-hover:opacity-100">
+
+            <button class="open-brv-btn group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md
+                   md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick View
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-eye text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+
+            <button class="open-qshop-modal group/btn relative flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-md md:-translate-y-[50px]
+                     md:h-11 md:w-[130px] md:overflow-hidden md:hover:bg-[#282828] md:hover:text-white">
+
+              <span class="hidden md:flex absolute inset-0 items-center justify-center text-sm text-[#333333] transition-transform duration-300 group-hover/btn:-translate-y-full">
+                Quick Shop
+              </span>
+
+              <span class="absolute inset-0 flex items-center justify-center
+                     md:translate-y-full md:transition-transform md:duration-300 md:group-hover/btn:translate-y-0">
+                <i class="fi fi-rr-shopping-cart text-base text-black md:group-hover/btn:text-white"></i>
+              </span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+      <div class="flex flex-col gap-1">
+        <p class="text-[14px] font-semibold text-[#333333]">
+          <a href=""> Blush Beanie </a>
+        </p>
+        <p class="text-[#696969] text-sm">
+          <span>$</span>
+          15.00
+        </p>
+      </div>
+    </div>
+
+  </section>
+  <script>
+    const colorDots = document.querySelectorAll(".color-dot");
+    colorDots.forEach(dot => {
+      dot.addEventListener("pointerenter", () => {
+        const card = dot.closest("div.flex.flex-col.gap-3");
+        const mainImg = card.querySelector(".main-img-cart");
+        mainImg.src = dot.dataset.img;
+      });
+    });
+  </script>
+
+
+</body>
+
+</html>

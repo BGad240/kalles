@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <!-- Flat Icons -->
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css" />
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+
+
+
+  <!-- poppoins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+  </style>
+
+</head>
+<body>
+
+
+
+
+
+  <div class="filter-modal-container hidden">
+
+    <div class="filter-overlay fixed inset-0 z-40 bg-black/50 opacity-0 duration-200 transition-all ease-in-out"></div>
+
+    <div class="filter-panel fixed top-0 left z-50 flex h-full w-4/5 max-w-sm flex-col bg-white will-change-transform -translate-x-[100%] opacity-0 duration-300 transition-all ease-in-out">
+
+      <div class="flex flex-shrink-0 items-center justify-between border-b p-5">
+        <h2 class="text-lg font-semibold uppercase tracking-wider">Filter</h2>
+        <button class="close-filter-btn p-1">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="flex-grow overflow-y-auto">
+
+        <div class="flex flex-col gap-5 border-b p-6">
+          <div class="flex flex-col gap-2">
+            <h3 class="text-base font-semibold">Availability</h3>
+            <div class="h-0.5 w-10 bg-gray-800"></div>
+          </div>
+          <div class="flex flex-col gap-4">
+            <label class="flex cursor-pointer items-center gap-3">
+              <input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-black focus:ring-black">
+              <span class="text-gray-700">In Stock</span>
+              <span class="text-gray-400">(761)</span>
+            </label>
+            <label class="flex cursor-pointer items-center gap-3">
+              <input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-black focus:ring-black">
+              <span class="text-gray-700">Out Of Stock</span>
+              <span class="text-gray-400">(119)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6 border-b p-6">
+          <div class="flex flex-col gap-2">
+            <h3 class="text-base font-semibold">Price</h3>
+            <div class="h-0.5 w-10 bg-gray-800"></div>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div class="relative h-1 w-full rounded-full bg-gray-200">
+              <div class="absolute h-1 rounded-full bg-black left-0 w-full"></div>
+              <div class="absolute -top-1.5 h-4 w-4 cursor-pointer rounded-full border-2 border-white bg-black shadow left-0"></div>
+              <div class="absolute -top-1.5 h-4 w-4 cursor-pointer rounded-full border-2 border-white bg-black shadow left-full"></div>
+            </div>
+            <div class="flex items-center justify-between text-sm">
+              <span>Price:</span>
+              <span class="font-semibold">$0.00 — $4,800.00</span>
+            </div>
+          </div>
+
+          <div>
+            <button class="w-full rounded-full border border-gray-800 py-2.5 px-8 font-semibold text-gray-800 transition-colors hover:bg-gray-800 hover:text-white">
+              FILTER
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-5 p-6">
+          <div class="flex flex-col gap-2">
+            <h3 class="text-base font-semibold">Product type</h3>
+            <div class="h-0.5 w-10 bg-gray-800"></div>
+          </div>
+          <div class="flex flex-col gap-4">
+            <label class="flex cursor-pointer items-center gap-3">
+              <input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-black focus:ring-black">
+              <span class="text-gray-700">Accessories</span>
+              <span class="text-gray-400">(5)</span>
+            </label>
+            <label class="flex cursor-pointer items-center gap-3">
+              <input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-black focus:ring-black">
+              <span class="text-gray-700">Bag</span>
+              <span class="text-gray-400">(2)</span>
+            </label>
+            <label class="flex cursor-pointer items-center gap-3">
+              <input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-black focus:ring-black">
+              <span class="text-gray-700">Camera</span>
+              <span class="text-gray-400">(2)</span>
+            </label>
+            <label class="flex cursor-pointer items-center gap-3">
+              <input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-black focus:ring-black">
+              <span class="text-gray-700">Decor</span>
+              <span class="text-gray-400">(8)</span>
+            </label>
+            <label class="flex cursor-pointer items-center gap-3">
+              <input type="checkbox" class="h-5 w-5 rounded border-gray-300 text-black focus:ring-black">
+              <span class="text-gray-700">Digital</span>
+              <span class="text-gray-400">(14)</span>
+            </label>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+
+
+  <script>
+    function closeModal(main, overlay, measure, cntr) {
+      main.classList.add(measure);
+      main.classList.replace("opacity-100", "opacity-0");
+      overlay.classList.replace("opacity-100", "opacity-0");
+      setTimeout(() => {
+        overlay?.classList.add("hidden");
+        cntr?.classList.add("hidden");
+      }, 707);
+    }
+
+    function openModal(main, overlay, measure, cntr) {
+      cntr?.classList.remove("hidden");
+      overlay.classList.remove("hidden");
+      setTimeout(() => overlay.classList.replace("opacity-0", "opacity-100"), 100);
+      setTimeout(() => {
+        main.classList.replace("opacity-0", "opacity-100");
+        main.classList.remove(measure);
+      }, 200);
+    }
+
+
+    /** =====================
+     * filter Modal
+     * ======================*/
+
+
+    const filterOpen = document.querySelector(".open-filter-btn")
+    const filterContainer = document.querySelector(".filter-modal-container");
+    const filterParent = document.querySelector(".filter-panel");
+    const filterOverlay = document.querySelector(".filter-overlay");
+    const closeFilterBtn = document.querySelector(".close-filter-btn")
+
+
+
+
+    closeFilterBtn?.addEventListener("click", () => closeModal(filterParent, filterOverlay, "-translate-x-[100%]", filterContainer))
+    filterOverlay?.addEventListener("click", () => closeModal(filterParent, filterOverlay, "-translate-x-[100%]", filterContainer))
+    filterOpen?.addEventListener('click', () => openModal(filterParent, filterOverlay, "-translate-x-[100%]", filterContainer));
+  </script>
+</body>
+
+</html>

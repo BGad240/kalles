@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <!-- Flat Icons -->
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css" />
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+
+
+
+  <!-- poppoins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+
+    .special-text {
+      font-family: "Dancing Script", cursive;
+    }
+
+    @layer utilities {
+      @keyframes fadeUp {
+        0% {
+          transform: translateY(40px);
+          opacity: 0;
+        }
+
+        100% {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+
+      @keyframes fadeLeft {
+        0% {
+          transform: translateX(80px);
+          opacity: 0;
+        }
+
+        100% {
+          transform: translateX(0);
+          opacity: 1;
+        }
+      }
+
+      @keyframes fadeDown {
+        0% {
+          transform: translateY(-80px);
+          opacity: 0;
+        }
+
+        100% {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+
+      @keyframes fadeimg {
+        0% {
+          opacity: 0;
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+
+      .animate-fadeUp {
+        animation: fadeUp 0.8s ease-out forwards;
+      }
+
+      .animate-left {
+        animation: fadeLeft 1.3s ease-out forwards;
+      }
+
+      .img-animate-fade {
+        animation: fadeimg 0.8s ease-out forwards;
+      }
+
+      .animate-down {
+        animation: fadeDown 0.8s ease-out forwards;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <section class="relative overflow-hidden z-[2]">
+    <div id="slider-track" class="flex transition-transform duration-700 h-full">
+
+      <div class="w-screen h-[400px] sm:h-[480px] md:h-screen flex-shrink-0 
+                flex flex-col justify-start items-start px-4 sm:px-8 md:px-[90px] relative">
+
+        <img src="./imgs/hero/slider-01.jpg" class="absolute inset-0 w-full h-full object-cover -z-10" />
+
+        <div class="w-full md:w-1/2 flex flex-col justify-center gap-3 sm:gap-4 md:gap-5 h-full">
+          <p class="text-xs sm:text-sm font-semibold tracking-widest text-gray-700 animate-fadeUp" style="animation-delay: 0.5s; animation-fill-mode: both;">
+            SUMMER 2023
+          </p>
+          <h1 class="text-xl sm:text-3xl md:text-5xl font-bold text-black leading-tight animate-fadeUp" style="animation-delay: 1s; animation-fill-mode: both;">
+            New Arrival Collection
+          </h1>
+          <div class="relative overflow-hidden bg-black text-white py-1.5 sm:py-2 px-4 sm:px-6 w-fit text-xs sm:text-sm md:text-base animate-fadeUp [animation-delay:1.5s] opacity-0
+          before:content-[''] before:absolute before:inset-0 before:w-full before:h-full
+          before:bg-[#00badb] before:z-[-1] before:translate-y-full before:hover:translate-y-0
+          before:duration-350 before:ease-in-out before:transition-all">
+            <a href="">Explore Now</a>
+          </div>
+
+
+
+
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="w-screen h-[400px] sm:h-[480px] md:h-screen flex-shrink-0 
+                flex flex-col justify-center items-end text-right 
+                px-4 sm:px-8 md:px-[90px] relative">
+
+        <img src="./imgs/hero/slide3.jpg" class="absolute inset-0 w-full h-full object-cover -z-10" />
+
+        <div class="w-full md:w-1/2 flex flex-col justify-center gap-3 sm:gap-4 md:gap-5 h-full">
+          <p class="text-xs sm:text-sm font-semibold tracking-widest text-gray-700 animate-left" style="animation-delay: 0.2s; animation-fill-mode: both;">
+            NEW SEASON
+          </p>
+          <h1 class="text-xl sm:text-3xl md:text-5xl font-bold text-black leading-tight animate-left" style="animation-delay: 0.6s; animation-fill-mode: both;">
+            Lookbook Collection
+          </h1>
+          <div class="self-end relative overflow-hidden bg-black text-white py-1.5 sm:py-2 px-4 sm:px-6 w-fit text-xs sm:text-sm md:text-base animate-left [animation-delay:1.5s] opacity-0
+          before:content-[''] before:absolute before:inset-0 before:w-full before:h-full
+          before:bg-[#00badb] before:z-[-1] before:translate-y-full before:hover:translate-y-0
+          before:duration-350 before:ease-in-out before:transition-all">
+            <a href="">Explore Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="w-screen h-[400px] sm:h-[480px] md:h-screen flex-shrink-0 
+                flex flex-col justify-center items-center text-center 
+                px-4 sm:px-8 md:px-[90px] relative">
+
+        <img src="./imgs/hero/slide2.jpg" class="absolute inset-0 w-full h-full object-cover -z-10" />
+
+        <div class="w-full flex flex-col justify-center items-center gap-3 sm:gap-4 md:gap-5 h-full">
+          <p class="text-xs sm:text-sm font-semibold tracking-widest text-gray-700 animate-down" style="animation-delay: 0.2s; animation-fill-mode: both;">
+            SUMMER SALE
+          </p>
+          <h1 class="text-xl sm:text-3xl md:text-5xl font-bold text-black leading-tight animate-down" style="animation-delay: 0.6s; animation-fill-mode: both;">
+            Save up to 70%
+          </h1>
+          <div class="relative overflow-hidden bg-black text-white py-1.5 sm:py-2 px-4 sm:px-6 w-fit text-xs sm:text-sm md:text-base animate-fadeUp [animation-delay:1.5s] opacity-0
+          before:content-[''] before:absolute before:inset-0 before:w-full before:h-full
+          before:bg-[#00badb] before:z-[-1] before:translate-y-full before:hover:translate-y-0
+          before:duration-350 before:ease-in-out before:transition-all">
+            <a href="">Explore Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <script>
+    /** =====================
+     * Slider Drag (Mouse & Touch)
+     * ===================== */
+    const sliderTrack = document.getElementById('slider-track');
+    const slides = document.querySelectorAll('#slider-track > div');
+
+    let isDragging = false,
+      startX = 0,
+      currentTranslate = 0,
+      prevTranslate = 0,
+      currentIndex = 0;
+
+    sliderTrack.addEventListener('mousedown', startDrag);
+    sliderTrack.addEventListener('mousemove', dragMove);
+    sliderTrack.addEventListener('mouseup', endDrag);
+    sliderTrack.addEventListener('mouseleave', endDrag);
+
+    sliderTrack.addEventListener('touchstart', startDrag);
+    sliderTrack.addEventListener('touchmove', dragMove);
+    sliderTrack.addEventListener('touchend', endDrag);
+
+    function startDrag(e) {
+      isDragging = true;
+      startX = getPositionX(e);
+      sliderTrack.style.transition = 'none';
+    }
+
+    function dragMove(e) {
+      if (!isDragging) return;
+      const currentPosition = getPositionX(e);
+      currentTranslate = prevTranslate + currentPosition - startX;
+      sliderTrack.style.transform = `translateX(${currentTranslate}px)`;
+    }
+
+    function endDrag() {
+      if (!isDragging) return;
+      isDragging = false;
+      const movedBy = currentTranslate - prevTranslate;
+
+      if (movedBy < -100 && currentIndex < slides.length - 1) currentIndex++;
+      if (movedBy > 100 && currentIndex > 0) currentIndex--;
+
+      setPositionByIndex();
+    }
+
+    function getPositionX(e) {
+      return e.type.includes('mouse') ? e.pageX : e.touches[0].clientX;
+    }
+
+    function setPositionByIndex() {
+      currentTranslate = currentIndex * -window.innerWidth;
+      prevTranslate = currentTranslate;
+      sliderTrack.style.transition = 'transform 0.5s ease';
+      sliderTrack.style.transform = `translateX(${currentTranslate}px)`;
+      resetAnimations(slides[currentIndex]);
+    }
+
+    function resetAnimations(slide) {
+      const animatedElements = slide.querySelectorAll('[class*="animate-"]');
+      animatedElements.forEach(el => {
+        el.style.animation = 'none';
+        el.offsetHeight;
+        el.style.animation = '';
+      });
+    }
+  </script>
+</body>
+
+</html>

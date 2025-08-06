@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <!-- Flat Icons -->
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css" />
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+
+
+
+  <!-- poppoins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+    </style>
+</head>
+
+<body>
+  <footer class="bg-[#f8f8f8] w-full">
+    <div class="lg:hidden flex flex-col gap-4 p-6">
+
+      <details class="flex flex-col gap-4 py-2">
+        <summary class="flex justify-between items-center text-[#787878] cursor-pointer">
+          Get in touch
+          <span><i class="fi fi-rr-plus"></i></span>
+        </summary>
+        <div class="flex flex-col gap-4 text-[#787878] text-sm">
+          <div>
+            <img src="./imgs/logo.webp" alt="">
+          </div>
+          <div class="flex gap-2 items-start">
+            <i class="fi fi-rr-marker text-xl"></i>
+            <p>184 Main Rd E, St Albans VIC 3021, Australia</p>
+          </div>
+          <div class="flex gap-2 items-start">
+            <i class="fi fi-rr-envelope text-xl"></i>
+            <p>contact@company.com</p>
+          </div>
+          <div class="flex gap-2 items-start">
+            <i class="fi fi-rr-phone-call text-xl"></i>
+            <p>+001 2233 456</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="py-2 flex flex-col gap-4">
+        <summary class="flex justify-between items-center text-[#787878] cursor-pointer">
+          Categories
+          <span><i class="fi fi-rr-plus"></i></span>
+        </summary>
+        <ul class="text-sm text-[#787878] flex flex-col gap-2 pl-[10px]">
+          <li><a href="">Men</a></li>
+          <li><a href="">Women</a></li>
+          <li><a href="">Accessories</a></li>
+          <li><a href="">Shoes</a></li>
+          <li><a href="">Watch</a></li>
+          <li><a href="">Dress</a></li>
+        </ul>
+      </details>
+
+      <details class="py-2 flex flex-col gap-4">
+        <summary class="flex justify-between items-center text-[#787878] cursor-pointer">
+          Information
+          <span><i class="fi fi-rr-plus"></i></span>
+        </summary>
+        <ul class="flex flex-col gap-2 text-sm text-[#787878] pl-[10px]">
+          <li><a href="">About Us</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">Terms & Conditions</a></li>
+          <li><a href="">Returns & Exchanges</a></li>
+          <li><a href="">Shipping & Delivery</a></li>
+          <li><a href="">Privacy Policy</a></li>
+        </ul>
+      </details>
+
+      <details class="py-2 flex flex-col gap-4">
+        <summary class="flex justify-between items-center text-[#787878] cursor-pointer">
+          Useful links
+          <span><i class="fi fi-rr-plus"></i></span>
+        </summary>
+        <ul class="flex flex-col gap-2 text-sm text-[#787878] pl-[10px]">
+          <li><a href="">Latest News</a></li>
+          <li><a href="">My Account</a></li>
+          <li><a href="">Size Guide</a></li>
+          <li><a href="">FAQs</a></li>
+          <li><a href="">FAQs 2</a></li>
+        </ul>
+      </details>
+
+      <details class="py-2 flex flex-col gap-4">
+        <summary class="flex justify-between items-center text-[#787878] cursor-pointer">
+          Newsletter Signup
+          <span><i class="fi fi-rr-plus"></i></span>
+        </summary>
+        <div class="flex flex-col gap-4 text-sm text-[#787878]">
+          <p>Subscribe to our newsletter and get 10% off your first purchase</p>
+          <div class="flex items-center gap-2 border-2 border-[#646464] rounded-full bg-white shadow-sm px-3 py-2">
+            <input type="text" placeholder="Enter your email" class="flex-1 bg-transparent border-none focus:outline-none text-sm" />
+            <button class="px-4 py-2 bg-black text-white text-sm rounded-full hover:bg-gray-800 transition">
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- ديسكتوب -->
+    <section class="hidden lg:grid grid-cols-2 lg:grid-cols-6 gap-10 py-8 px-10 xl:px-[70px]">
+      <div class="flex flex-col gap-8">
+        <div><img src="./imgs/logo.webp" alt="logo" /></div>
+        <div class="flex flex-col gap-3 text-[#787878] text-sm">
+          <div class="flex gap-2 items-start">
+            <i class="fi fi-rr-marker text-xl"></i>
+            <p>184 Main Rd E, St Albans VIC 3021, Australia</p>
+          </div>
+          <div class="flex gap-2 items-start">
+            <i class="fi fi-rr-envelope text-xl"></i>
+            <p>contact@company.com</p>
+          </div>
+          <div class="flex gap-2 items-start">
+            <i class="fi fi-rr-phone-call text-xl"></i>
+            <p>+001 2233 456</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6 lg:items-center">
+        <h1 class="text-lg font-semibold">Categories</h1>
+        <ul class="flex flex-col gap-2 text-sm text-[#787878]">
+          <li><a href="">Men</a></li>
+          <li><a href="">Women</a></li>
+          <li><a href="">Accessories</a></li>
+          <li><a href="">Shoes</a></li>
+          <li><a href="">Watch</a></li>
+          <li><a href="">Dress</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <h1 class="text-lg font-semibold">Information</h1>
+        <ul class="flex flex-col gap-2 text-sm text-[#787878]">
+          <li><a href="">About Us</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">Terms & Conditions</a></li>
+          <li><a href="">Returns & Exchanges</a></li>
+          <li><a href="">Shipping & Delivery</a></li>
+          <li><a href="">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <h1 class="text-lg font-semibold">Useful Links</h1>
+        <ul class="flex flex-col gap-2 text-sm text-[#787878]">
+          <li><a href="">Latest News</a></li>
+          <li><a href="">My Account</a></li>
+          <li><a href="">Size Guide</a></li>
+          <li><a href="">FAQs</a></li>
+          <li><a href="">FAQs 2</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-6 col-span-2">
+        <h1 class="text-lg font-semibold">Newsletter Signup</h1>
+        <div class="flex flex-col gap-2 text-sm text-[#787878]">
+          <p>Subscribe to our newsletter and get 10% off your first purchase</p>
+          <div class="flex items-center gap-2 border-2 border-[#646464] rounded-full bg-white shadow-sm px-1 py-1">
+            <input type="text" placeholder="Enter your email" class="flex-1 bg-transparent border-none focus:outline-none text-sm" />
+            <button class="px-4 py-2 bg-black text-white text-sm rounded-full hover:bg-gray-800 transition">
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="copy-rights"></section>
+  </footer>
+</body>
+
+</html>

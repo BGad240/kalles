@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <!-- Flat Icons -->
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css" />
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+
+
+
+  <!-- poppoins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+  </style>
+</head>
+
+
+
+
+
+<body>
+  <header class="px-[10px] md:px-[20px] flex items-center justify-between h-[70px] fixed top-0 left-0 w-full z-[3] bg-white">
+    <div class="md:hidden">
+      <svg xmlns="http://www.w3.org/2000/svg" width="30" height="16" viewBox="0 0 30 16" fill="currentColor" class="hover:text-[#00badb] duration-300 transition-colors cursor-pointer sb-open-btn">
+        <rect width="30" height="1.5"></rect>
+        <rect y="7" width="20" height="1.5"></rect>
+        <rect y="14" width="30" height="1.5"></rect>
+      </svg>
+    </div>
+    <div class="flex md:block justify-center flex-1 md:flex-none">
+      <img src="./imgs/logo.webp" alt="" />
+    </div>
+    <nav class="hidden flex-1 md:flex justify-center items-center relative h-full">
+      <ul class="flex items-center gap-5 h-full">
+        <li class="group/shop h-full flex items-center">
+          <a href="" class=""> shop </a>
+          <div class="hidden group-hover/shop:block absolute top-full z-[3] left-0 w-full min-h-[200px] bg-white shadow-lg p-4">
+            <div class="grid grid-cols-2 gap-4">
+              <div class="grid grid-cols-3 gap-4">
+                <div class="flex flex-col gap-4 text-sm">
+                  <h1 class="border-b pb-2">Shop Pages</h1>
+                  <ul class="text-[#787878] text-sm flex flex-col gap-4">
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">grid</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">masonry</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">packery</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">left sidebar</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">right sidebar</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="flex flex-col gap-4 text-sm">
+                  <h1 class="border-b pb-2">Shop Pages</h1>
+                  <ul class="text-[#787878] text-sm flex flex-col gap-4">
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">grid</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">masonry</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">packery</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">left sidebar</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">right sidebar</a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="flex flex-col gap-4 text-sm">
+                  <h1 class="border-b pb-2">Shop Pages</h1>
+                  <ul class="text-[#787878] text-sm flex flex-col gap-4">
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">grid</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">masonry</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">packery</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">left sidebar</a>
+                    </li>
+                    <li class="hover:text-[#00badb] transition-colors duration-300">
+                      <a href="">right sidebar</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-4">
+                <div class="relative overflow-hidden">
+                  <img src="./imgs/megamenu/woman.webp" alt="" class="object-cover w-full h-full hover:scale-110 duration-300 transition-all" />
+                  <div class="absolute bottom-3 left-[50%] -translate-x-[50%] bg-white py-2 px-6 hover:bg-black hover:text-white font-semibold duration-300 transition-colors cursor-pointer">
+                    <a href="" class="text-sm"> Women</a>
+                  </div>
+                </div>
+                <div class="relative overflow-hidden">
+                  <img src="./imgs/megamenu/MEN.jpg" alt="" class="object-cover w-full h-full hover:scale-110 duration-300 transition-all" />
+                  <div class="absolute bottom-3 left-[50%] -translate-x-[50%] bg-white py-2 px-8 hover:bg-black hover:text-white font-semibold duration-300 transition-colors cursor-pointer">
+                    <a href="" class="text-sm"> Men</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="group/product h-full flex items-center">
+          <a href="#" class="py-4"> Product </a>
+          <div class="hidden group-hover/product:block absolute top-full z-[3] left-0 w-full bg-white shadow-lg p-6">
+            <div class="grid grid-cols-4 gap-x-8">
+              <div class="flex flex-col gap-4 text-sm">
+                <h1 class="border-b pb-2 font-semibold text-gray-800">
+                  PRODUCT LAYOUTS
+                </h1>
+                <ul class="text-gray-500 text-sm flex flex-col gap-3">
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Detail Layout 1</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Detail Layout 2</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Detail Layout 3</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Detail Layout 4</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Bottom Thumbnails</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Right Thumbnails</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Without Thumbnails</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Left Sidebar</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Right Sidebar</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Drawer Sidebar</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Tab Accordions</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Tab Accordions Inner</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product ATC Full</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product FullWidth</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col gap-4 text-sm">
+                <h1 class="border-b pb-2 font-semibold text-gray-800">
+                  PRODUCT DETAILS
+                </h1>
+                <ul class="text-gray-500 text-sm flex flex-col gap-3">
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">External/Affiliate Product</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Product Simple</a>
+                    <span class="inline-block align-middle rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#ff4343] text-white">Hot</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Group</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Variable</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Inner Zoom #1</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Inner Zoom #2</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">External Zoom</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">PhotoSwipe Popup</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Video</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Product 3D, AR models</a>
+                    <span class="inline-block align-middle rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#ff4343] text-white">Hot</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Product options & customizer</a>
+                    <span class="inline-block align-middle rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#ff4343] text-white">Hot</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Advanced Product Types</a>
+                    <span class="inline-block align-middle rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#00badb] text-white">New</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Recipient information form for gift card products</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col gap-4 text-sm">
+                <h1 class="border-b pb-2 font-semibold text-gray-800">
+                  PRODUCT SWATCH
+                </h1>
+                <ul class="text-gray-500 text-sm flex flex-col gap-3">
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Color Swatch</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Gallery Swatch</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Images Swatch</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Swatch Rectangle</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Swatch Rectangle Size</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Swatch Radio</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Swatch Color Radio</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Swatch Simple</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Swatch Simple Color</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col gap-4 text-sm">
+                <h1 class="border-b pb-2 font-semibold text-gray-800">
+                  PRODUCT FEATURES
+                </h1>
+                <ul class="text-gray-500 text-sm flex flex-col gap-3">
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Frequently Bought Together</a>
+                    <span class="inline-block align-middle rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#ff4343] text-white">Hot</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Pre-orders</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Product Upsell Features</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Back in stock notification</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Product pickup</a>
+                    <span class="inline-block align-middle rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#00badb] text-white">New</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Variant Images Grouped</a>
+                    <span class="inline-block align-middle rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#ff4343] text-white">Hot</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Size Guide HTML</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Delivery & Return</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Ask a Question</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">360° product viewer</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Dynamic Checkout Buttons</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Sticky Add To Cart</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Complimentary products</a>
+                    <span class="inline-block align-middle rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#00badb] text-white">New</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="group/sale h-full flex items-center">
+          <a href=""> sale </a>
+          <div class="hidden group-hover/sale:grid grid-cols-5 gap-5 absolute top-full left-0 w-full bg-white z-[3] p-5">
+            <ul class="w-full divide-y divide-gray-200">
+              <li class="py-3 text-sm font-medium text-gray-800 hover:text-[#00badb] duration-300 transition-colors">
+                <a href="#" class="block w-full">ACCESSORIES</a>
+              </li>
+              <li class="py-3 text-sm font-medium text-gray-800 hover:text-[#00badb] duration-300 transition-colors">
+                <a href="#" class="block w-full">MEN</a>
+              </li>
+              <li class="py-3 text-sm font-medium text-gray-800 hover:text-[#00badb] duration-300 transition-colors">
+                <a href="#" class="block w-full">WOMEN</a>
+              </li>
+              <li class="py-3 text-sm font-medium text-gray-800 hover:text-[#00badb] duration-300 transition-colors">
+                <a href="#" class="block w-full">FASHION</a>
+              </li>
+              <li class="py-3 text-sm font-medium text-gray-800 hover:text-[#00badb] duration-300 transition-colors">
+                <a href="#" class="block w-full">BAG</a>
+              </li>
+              <li class="py-3 text-sm font-medium text-gray-800 hover:text-[#00badb] duration-300 transition-colors">
+                <a href="#" class="block w-full">SHOES</a>
+              </li>
+              <li class="py-3 text-sm font-medium text-gray-800 hover:text-[#00badb] duration-300 transition-colors">
+                <a href="#" class="block w-full">DRESS</a>
+              </li>
+            </ul>
+            <div class="flex flex-col gap-3">
+              <div class="relative group overflow-hidden">
+                <img src="./imgs/trending/icecap2.jpg" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+                <img src="./imgs/trending/icecap.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+                <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+                  <div class="absolute top-4 left-5 flex flex-col gap-1">
+                    <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+                      <i class="text-xl fi fi-rr-shuffle"></i>
+                    </span>
+                    <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+                      <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+                    </span>
+                  </div>
+                  <div class="absolute left-[50%] top-[30%] -translate-x-[50%] translate-y-0 opacity-0 transition-all duration-300 group-hover:top-[40%] group-hover:opacity-100 grid gap-2">
+                    <button class="open-brv-btn overflow-hidden group/btn relative bg-white py-2 w-[120px] rounded-full duration-300 text-sm text-[#333333] hover:bg-[#282828] hover:text-white">
+                      <p class="group-hover/btn:text-white group-hover/btn:-translate-y-[200px] transition-all duration-300 ease-in-out">
+                        Quick View
+                      </p>
+                      <p class="text-black absolute transition-all duration-150 ease-in-out group-hover/btn:top-[50%] top-[200px] -translate-y-[45%] left-[50%] -translate-x-[50%]">
+                        <i class="text-white fi fi-rr-eye"></i>
+                      </p>
+                    </button>
+                    <button class="open-qshop-modal overflow-hidden group/btn relative bg-white py-2 w-[120px] ease-in-out rounded-full duration-300 text-sm text-[#333333] hover:bg-[#282828] hover:text-white">
+                      <p class="group-hover/btn:text-white group-hover/btn:-translate-y-[200px] transition-all duration-300 ease-in-out">
+                        Quick Shop
+                      </p>
+                      <p class="text-black absolute transition-all duration-150 ease-in-out group-hover/btn:top-[50%] top-[200px] -translate-y-[45%] left-[50%] -translate-x-[50%]">
+                        <i class="text-white fi fi-rr-eye"></i>
+                      </p>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <p class="text-[14px] font-semibold text-[#333333]">
+                  <a href=""> Blush Beanie </a>
+                </p>
+                <p class="text-[#696969] text-sm">
+                  <span>$</span>
+                  15.00
+                </p>
+              </div>
+              <div class="flex gap-3 justify-center">
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-red-300" data-img="./imgs/trending/icecappink.webp"></span>
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-gray-300" data-img="./imgs/trending/icecap2.jpg">
+                </span>
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-black" data-img="./imgs/trending/icecap.jpg">
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="relative group overflow-hidden">
+                <img src="./imgs/trending/icecap2.jpg" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+                <img src="./imgs/trending/icecap.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+                <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+                  <div class="absolute top-4 left-5 flex flex-col gap-1">
+                    <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+                      <i class="text-xl fi fi-rr-shuffle"></i>
+                    </span>
+                    <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+                      <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+                    </span>
+                  </div>
+                  <div class="absolute left-[50%] top-[30%] -translate-x-[50%] translate-y-0 opacity-0 transition-all duration-300 group-hover:top-[40%] group-hover:opacity-100 grid gap-2">
+                    <button class="open-brv-btn overflow-hidden group/btn relative bg-white py-2 w-[120px] rounded-full duration-300 text-sm text-[#333333] hover:bg-[#282828] hover:text-white">
+                      <p class="group-hover/btn:text-white group-hover/btn:-translate-y-[200px] transition-all duration-300 ease-in-out">
+                        Quick View
+                      </p>
+                      <p class="text-black absolute transition-all duration-150 ease-in-out group-hover/btn:top-[50%] top-[200px] -translate-y-[45%] left-[50%] -translate-x-[50%]">
+                        <i class="text-white fi fi-rr-eye"></i>
+                      </p>
+                    </button>
+                    <button class="open-qshop-modal overflow-hidden group/btn relative bg-white py-2 w-[120px] ease-in-out rounded-full duration-300 text-sm text-[#333333] hover:bg-[#282828] hover:text-white">
+                      <p class="group-hover/btn:text-white group-hover/btn:-translate-y-[200px] transition-all duration-300 ease-in-out">
+                        Quick Shop
+                      </p>
+                      <p class="text-black absolute transition-all duration-150 ease-in-out group-hover/btn:top-[50%] top-[200px] -translate-y-[45%] left-[50%] -translate-x-[50%]">
+                        <i class="text-white fi fi-rr-eye"></i>
+                      </p>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <p class="text-[14px] font-semibold text-[#333333]">
+                  <a href=""> Blush Beanie </a>
+                </p>
+                <p class="text-[#696969] text-sm">
+                  <span>$</span>
+                  15.00
+                </p>
+              </div>
+              <div class="flex gap-3 justify-center">
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-red-300" data-img="./imgs/trending/icecappink.webp"></span>
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-gray-300" data-img="./imgs/trending/icecap2.jpg">
+                </span>
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-black" data-img="./imgs/trending/icecap.jpg">
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="relative group overflow-hidden">
+                <img src="./imgs/trending/icecap2.jpg" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+                <img src="./imgs/trending/icecap.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+                <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+                  <div class="absolute top-4 left-5 flex flex-col gap-1">
+                    <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+                      <i class="text-xl fi fi-rr-shuffle"></i>
+                    </span>
+                    <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+                      <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+                    </span>
+                  </div>
+                  <div class="absolute left-[50%] top-[30%] -translate-x-[50%] translate-y-0 opacity-0 transition-all duration-300 group-hover:top-[40%] group-hover:opacity-100 grid gap-2">
+                    <button class="open-brv-btn overflow-hidden group/btn relative bg-white py-2 w-[120px] rounded-full duration-300 text-sm text-[#333333] hover:bg-[#282828] hover:text-white">
+                      <p class="group-hover/btn:text-white group-hover/btn:-translate-y-[200px] transition-all duration-300 ease-in-out">
+                        Quick View
+                      </p>
+                      <p class="text-black absolute transition-all duration-150 ease-in-out group-hover/btn:top-[50%] top-[200px] -translate-y-[45%] left-[50%] -translate-x-[50%]">
+                        <i class="text-white fi fi-rr-eye"></i>
+                      </p>
+                    </button>
+                    <button class="open-qshop-modal overflow-hidden group/btn relative bg-white py-2 w-[120px] ease-in-out rounded-full duration-300 text-sm text-[#333333] hover:bg-[#282828] hover:text-white">
+                      <p class="group-hover/btn:text-white group-hover/btn:-translate-y-[200px] transition-all duration-300 ease-in-out">
+                        Quick Shop
+                      </p>
+                      <p class="text-black absolute transition-all duration-150 ease-in-out group-hover/btn:top-[50%] top-[200px] -translate-y-[45%] left-[50%] -translate-x-[50%]">
+                        <i class="text-white fi fi-rr-eye"></i>
+                      </p>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <p class="text-[14px] font-semibold text-[#333333]">
+                  <a href=""> Blush Beanie </a>
+                </p>
+                <p class="text-[#696969] text-sm">
+                  <span>$</span>
+                  15.00
+                </p>
+              </div>
+              <div class="flex gap-3 justify-center">
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-red-300" data-img="./imgs/trending/icecappink.webp"></span>
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-gray-300" data-img="./imgs/trending/icecap2.jpg">
+                </span>
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-black" data-img="./imgs/trending/icecap.jpg">
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <div class="relative group overflow-hidden">
+                <img src="./imgs/trending/icecap2.jpg" alt="" class="main-img-cart w-full h-full object-cover group-hover:scale-110 duration-700 group-hover:opacity-0" />
+                <img src="./imgs/trending/icecap.jpg" alt="" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 duration-700 transition-all ease-in-out opacity-0 group-hover:opacity-100" />
+
+                <div class="absolute inset-0 w-full h-full z-[2] group-hover:bg-black/40 overflow-hidden">
+                  <div class="absolute top-4 left-5 flex flex-col gap-1">
+                    <span class="text-white -translate-y-[40px] duration-700 group-hover:translate-y-[0]">
+                      <i class="text-xl fi fi-rr-shuffle"></i>
+                    </span>
+                    <span class="-translate-x-[40px] duration-700 group-hover:translate-x-[0]">
+                      <i class="text-xl text-white fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+                    </span>
+                  </div>
+                  <div class="absolute left-[50%] top-[30%] -translate-x-[50%] translate-y-0 opacity-0 transition-all duration-300 group-hover:top-[40%] group-hover:opacity-100 grid gap-2">
+                    <button class="open-brv-btn overflow-hidden group/btn relative bg-white py-2 w-[120px] rounded-full duration-300 text-sm text-[#333333] hover:bg-[#282828] hover:text-white">
+                      <p class="group-hover/btn:text-white group-hover/btn:-translate-y-[200px] transition-all duration-300 ease-in-out">
+                        Quick View
+                      </p>
+                      <p class="text-black absolute transition-all duration-150 ease-in-out group-hover/btn:top-[50%] top-[200px] -translate-y-[45%] left-[50%] -translate-x-[50%]">
+                        <i class="text-white fi fi-rr-eye"></i>
+                      </p>
+                    </button>
+                    <button class="open-qshop-modal overflow-hidden group/btn relative bg-white py-2 w-[120px] ease-in-out rounded-full duration-300 text-sm text-[#333333] hover:bg-[#282828] hover:text-white">
+                      <p class="group-hover/btn:text-white group-hover/btn:-translate-y-[200px] transition-all duration-300 ease-in-out">
+                        Quick Shop
+                      </p>
+                      <p class="text-black absolute transition-all duration-150 ease-in-out group-hover/btn:top-[50%] top-[200px] -translate-y-[45%] left-[50%] -translate-x-[50%]">
+                        <i class="text-white fi fi-rr-eye"></i>
+                      </p>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <p class="text-[14px] font-semibold text-[#333333]">
+                  <a href=""> Blush Beanie </a>
+                </p>
+                <p class="text-[#696969] text-sm">
+                  <span>$</span>
+                  15.00
+                </p>
+              </div>
+              <div class="flex gap-3 justify-center">
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-red-300" data-img="./imgs/trending/icecappink.webp"></span>
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-gray-300" data-img="./imgs/trending/icecap2.jpg">
+                </span>
+                <span class="color-dot inline-block w-4 h-4 border border-white outline outline-[1px] outline-gray-300 rounded-full bg-black" data-img="./imgs/trending/icecap.jpg">
+                </span>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="group/pages h-full flex items-center">
+          <a href="#" class="py-4"> Pages </a>
+          <div class="hidden group-hover/pages:block absolute top-full z-[3] left-0 w-full bg-white shadow-lg p-6">
+            <div class="grid grid-cols-4 gap-x-8">
+              <div class="flex flex-col gap-4 text-sm">
+                <h1 class="border-b pb-2 font-semibold text-gray-800">
+                  PORTFOLIO
+                </h1>
+                <ul class="text-gray-500 text-sm flex flex-col gap-3">
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Portfolio 2 Columns</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Portfolio 3 Columns</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Portfolio 4 Columns</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Portfolio With Lookbook</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Portfolio With Shop</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Portfolio With Instagram Shop</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col gap-4 text-sm">
+                <h1 class="border-b pb-2 font-semibold text-gray-800">
+                  HEADER LAYOUTS
+                </h1>
+                <ul class="text-gray-500 text-sm flex flex-col gap-3">
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header inline</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header logo center</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header logo left, search form</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header menu split</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header transparent</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header sidebar</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header sidebar with search form</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header with categories menu</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header menu in bottom</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Header vertical</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col gap-4 text-sm">
+                <h1 class="border-b pb-2 font-semibold text-gray-800">
+                  FEATURES
+                </h1>
+                <ul class="text-gray-500 text-sm flex flex-col gap-3">
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Storefront filtering</a>
+                    <span class="inline-block rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#ff4343] text-white">Hot</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Catalog mode</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Cookies law info</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Age verification</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Footer sticky</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Compare</a>
+                    <span class="inline-block rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#00badb] text-white">New</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Popup Newsletter</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Frequently Bought Together</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Variant Images Grouped</a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- OTHER PAGES -->
+              <div class="flex flex-col gap-4 text-sm">
+                <h1 class="border-b pb-2 font-semibold text-gray-800">
+                  OTHER PAGES
+                </h1>
+                <ul class="text-gray-500 text-sm flex flex-col gap-3">
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Contact Us</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">About Us</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300 flex items-center gap-2">
+                    <a href="#">Store locator</a>
+                    <span class="inline-block rounded-full px-2 py-0.5 text-[9px] font-bold bg-[#ff4343] text-white">Hot</span>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Cart</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">My Account</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Wishlist</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">FAQs</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Brands</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">404</a>
+                  </li>
+                  <li class="hover:text-[#00badb] transition-colors duration-300">
+                    <a href="#">Timeline</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="group/lookbook relative h-full flex items-center">
+          <a href="#" class="py-4"> lookbook </a>
+
+          <ul class="absolute top-full left-0 z-[3] w-60 bg-white shadow-lg py-2 hidden group-hover/lookbook:block transition-all duration-300">
+            <li>
+              <a href="#" class="block w-full px-5 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-[#00badb]">
+                Lookbook Slider
+              </a>
+            </li>
+            <li>
+              <a href="#" class="block w-full px-5 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-[#00badb]">
+                Lookbook Section
+              </a>
+            </li>
+            <li>
+              <a href="#" class="block w-full px-5 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-[#00badb]">
+                Lookbook Instagram
+              </a>
+            </li>
+            <li>
+              <a href="#" class="block w-full px-5 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-[#00badb]">
+                Lookbook Facebook
+              </a>
+            </li>
+            <li>
+              <a href="#" class="block w-full px-5 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-[#00badb]">
+                Lookbook Blog Post
+              </a>
+            </li>
+            <li>
+              <a href="#" class="block w-full px-5 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-[#00badb]">
+                Lookbook Portfolio
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="group/blog h-full flex items-center">
+          <a href="#" class="py-4"> Blog </a>
+
+          <div class="hidden group-hover/blog:block absolute top-full z-[3] left-0 w-full bg-white shadow-lg p-8">
+            <div class="grid grid-cols-3 gap-x-10">
+              <div class="flex flex-col gap-3">
+                <h1 class="text-xs font-semibold tracking-widest text-gray-800 border-b pb-3">
+                  BLOG LAYOUT
+                </h1>
+                <ul class="flex flex-col gap-2">
+                  <li>
+                    <a href="#" class="block py-2 text-sm text-gray-600 hover:text-[#00badb]">Grid layout</a>
+                  </li>
+                  <li>
+                    <a href="#" class="block py-2 text-sm text-gray-600 hover:text-[#00badb]">Masonry layout</a>
+                  </li>
+                  <li>
+                    <a href="#" class="block py-2 text-sm text-gray-600 hover:text-[#00badb]">Left sidebar</a>
+                  </li>
+                  <li>
+                    <a href="#" class="block py-2 text-sm text-gray-600 hover:text-[#00badb]">Right sidebar</a>
+                  </li>
+                  <li>
+                    <a href="#" class="block py-2 text-sm text-gray-600 hover:text-[#00badb]">Sidebar drawer</a>
+                  </li>
+                  <li>
+                    <a href="#" class="block py-2 text-sm text-gray-600 hover:text-[#00badb]">Single Post with Product Listing</a>
+                  </li>
+                  <li>
+                    <a href="#" class="block py-2 text-sm text-gray-600 hover:text-[#00badb]">Single Post with Instagram Shop</a>
+                  </li>
+                  <li>
+                    <a href="#" class="block py-2 text-sm text-gray-600 hover:text-[#00badb]">Single Post with Categories</a>
+                  </li>
+                  <li>
+                    <a href="#" class="block py-2 text-sm text-gray-600 hover:text-[#00badb]">Single Post with Lookbook</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="col-span-2">
+                <div class="grid grid-cols-2 gap-8">
+                  <div class="flex flex-col gap-3">
+                    <div class="relative overflow-hidden">
+                      <img src="./imgs/latest/couple-7-1.webp" alt="Blog post image" class="w-full hover:scale-110 duration-300 transition-all" />
+                      <button class="absolute left-3 top-1/2 -translate-y-1/2 bg-white/80 rounded-full w-8 h-8 flex items-center justify-center hover:bg-white transition-all shadow-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                        </svg>
+                      </button>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <p class="text-xs text-gray-500">Fashion, Life Style</p>
+                      <h2 class="text-lg font-medium text-gray-900 hover:text-[#00badb] cursor-pointer">
+                        Spring – Summer Trending 2020
+                      </h2>
+                      <p class="text-xs text-gray-400">
+                        By admin on May 11, 2022 | 11 comments
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col gap-3">
+                    <div class="relative overflow-hidden">
+                      <img src="./imgs/latest/latest2.webp" alt="Blog post image" class="w-full hover:scale-110 duration-300 transition-all" />
+                      <button class="absolute right-3 top-1/2 -translate-y-1/2 bg-white/80 rounded-full w-8 h-8 flex items-center justify-center hover:bg-white transition-all shadow-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                        </svg>
+                      </button>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <p class="text-xs text-gray-500">
+                        Tech, Fashion, Life Style
+                      </p>
+                      <h2 class="text-lg font-medium text-gray-900 hover:text-[#00badb] cursor-pointer">
+                        The Easiest Way to Break Out on Top
+                      </h2>
+                      <p class="text-xs text-gray-400">
+                        By admin on May 11, 2022 | 11 comments
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="flex gap-1 text-lg font-semibold md:gap-3 items-center justify-end">
+      <span class="inline-flex items-center justify-center w-5 h-5">
+        <i class="open-search-btn fi fi-rr-search transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+      </span>
+      <a href="wishlist.html">
+        <span class="hidden md:inline-flex items-center justify-center w-5 h-5">
+          <i class="fi fi-sr-heart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+        </span>
+      </a>
+      <span class="open-cart-btn inline-flex items-center justify-center w-5 h-5">
+        <i class="fi fi-rr-shopping-cart transform transition duration-200 hover:text-[#00badb] hover:text-lg text-gray-700 cursor-pointer"></i>
+      </span>
+    </div>
+  </header>
+</body>
+
+</html>

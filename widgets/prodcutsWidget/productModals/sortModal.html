@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <!-- Flat Icons -->
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-rounded/css/uicons-solid-rounded.css" />
+  <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-brands/css/uicons-brands.css" />
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+
+
+
+  <!-- poppoins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="sort-modal-container hidden">
+
+    <div class="sort-overlay fixed inset-0 z-[3] bg-black/40 opacity-0 transition-opacity duration-300 ease-in-out"></div>
+
+    <div class="sort-modal fixed bottom-0 left-0 z-[3] flex w-full flex-col gap-4 transform rounded-t-2xl bg-white p-5 shadow-lg opacity-0 transition-all duration-300 ease-in-out will-change-transform
+                md:left-1/2 md:max-w-md md:-translate-x-1/2 md:bottom-0  translate-y-full">
+
+      <div class="flex items-center justify-between border-b pb-4">
+        <h3 class="text-sm font-semibold uppercase tracking-widest text-gray-800">Sort by:</h3>
+        <button class="close-sort-btn p-1 text-gray-500 hover:text-black">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <ul class="flex flex-col">
+        <li>
+          <button class="w-full rounded-md px-3 py-3 text-left text-gray-700 hover:bg-gray-100">Featured</button>
+        </li>
+        <li>
+          <button class="w-full rounded-md px-3 py-3 text-left text-gray-700 hover:bg-gray-100">Best selling</button>
+        </li>
+        <li>
+          <button class="w-full rounded-md bg-blue-50 px-3 py-3 text-left font-semibold text-blue-600">Alphabetically, A-Z</button>
+        </li>
+        <li>
+          <button class="w-full rounded-md px-3 py-3 text-left text-gray-700 hover:bg-gray-100">Alphabetically, Z-A</button>
+        </li>
+        <li>
+          <button class="w-full rounded-md px-3 py-3 text-left text-gray-700 hover:bg-gray-100">Price, low to high</button>
+        </li>
+        <li>
+          <button class="w-full rounded-md px-3 py-3 text-left text-gray-700 hover:bg-gray-100">Price, high to low</button>
+        </li>
+        <li>
+          <button class="w-full rounded-md px-3 py-3 text-left text-gray-700 hover:bg-gray-100">Date, old to new</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+
+
+  <script>
+    function closeModal(main, overlay, measure, cntr) {
+      main.classList.add(measure);
+      main.classList.replace("opacity-100", "opacity-0");
+      overlay.classList.replace("opacity-100", "opacity-0");
+      setTimeout(() => {
+        overlay?.classList.add("hidden");
+        cntr?.classList.add("hidden");
+      }, 707);
+    }
+
+    function openModal(main, overlay, measure, cntr) {
+      cntr?.classList.remove("hidden");
+      overlay.classList.remove("hidden");
+      setTimeout(() => overlay.classList.replace("opacity-0", "opacity-100"), 100);
+      setTimeout(() => {
+        main.classList.replace("opacity-0", "opacity-100");
+        main.classList.remove(measure);
+      }, 200);
+    }
+
+
+
+
+    /** =====================
+     * sort Modal
+     * ======================*/
+
+    const openBottomSort = document.querySelector(".bottom-sort-open-btn")
+    const sortBottomModalCntr = document.querySelector(".sort-modal-container");
+    const sortBParent = document.querySelector(".sort-modal");
+    const sortbOverlay = document.querySelector(".sort-overlay");
+    const closeBtmSortBtn = document.querySelector(".close-sort-btn")
+
+
+    console.log(sortBParent)
+
+    closeBtmSortBtn?.addEventListener("click", () => closeModal(sortBParent, sortbOverlay, "translate-y-full", sortBottomModalCntr))
+    sortbOverlay?.addEventListener("click", () => closeModal(sortBParent, sortbOverlay, "translate-y-full", sortBottomModalCntr))
+    openBottomSort?.addEventListener('click', () => openModal(sortBParent, sortbOverlay, "translate-y-full", sortBottomModalCntr));
+
+  </script>
+</body>
+
+</html>
